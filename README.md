@@ -131,6 +131,21 @@ The full list of what changed release by release is in the [changelog](CHANGELOG
 
 ## Quick start
 
+### Browser-only deployment (this fork)
+
+The `calefi` branch can run on Vercel without an account or a backend. It starts empty,
+stores workouts in this browser, and includes the exercise media. Export backups from
+**Settings → Data & backup**; browser data is not synchronized between devices.
+
+Use `frontend` as the Vercel Root Directory and enable **Include source files outside
+of the Root Directory**. `frontend/vercel.json` runs `npm run build:standalone`, including
+the media staging step. The initial language is Brazilian Portuguese; users can change it
+in Settings. Set `VITE_DEFAULT_LANG` at build time to change the initial language.
+
+The normal `npm run build` remains the self-hosted version described below.
+
+### Self-hosted
+
 You need [Docker](https://docs.docker.com/get-docker/) with Compose.
 
 ```bash

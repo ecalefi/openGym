@@ -191,6 +191,7 @@ export function searchSettings(query, ctx, tr = t) {
     consider({ page: id, title: PAGES[id].title, icon: PAGES[id].icon, tint: PAGES[id].tint }, true)
   }
   for (const e of SEARCH) {
+    if (ctx.standalone && (e.page === 'account' || e.title === 'Show connection status')) continue
     if (!pageVisible(PAGES[e.page].parent || e.page, ctx)) continue
     if (e.when && !e.when(ctx)) continue
     consider(e, false)
