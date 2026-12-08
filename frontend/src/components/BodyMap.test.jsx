@@ -37,6 +37,15 @@ async function renderMap(props = {}) {
 }
 
 describe('BodyMap interaction semantics', () => {
+  it('marks multiple selected muscles without changing single-selection callers', async () => {
+    await renderMap({ selected: ['chest', 'biceps'], onMuscle: vi.fn() })
+    for (const name of ['Chest', 'Biceps']) {
+      const paths = [...container.querySelectorAll(`.bm-m[aria-label="${name}"]`)]
+      expect(paths.length).toBeGreaterThan(0)
+      expect(paths.every(p => p.getAttribute('aria-pressed') === 'true')).toBe(true)
+    }
+    expect(container.querySelector('.bm-m[aria-label="Triceps"]').getAttribute('aria-pressed')).toBe('false')
+  })
   it('keeps noninteractive maps as images without focusable muscle controls', async () => {
     await renderMap()
     expect(container.querySelectorAll('svg[role="img"]')).toHaveLength(2)

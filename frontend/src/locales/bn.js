@@ -1,5 +1,21 @@
 // Bengali UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "পেশি অনুযায়ী প্রশিক্ষণ",
+  "Review your workout": "ওয়ার্কআউট পর্যালোচনা করুন",
+  "Choose the muscles you want to train.": "যে পেশিগুলো প্রশিক্ষণ দিতে চান সেগুলো বেছে নিন।",
+  "Tap the map or choose below. You can select more than one muscle.": "মানচিত্রে চাপুন বা নিচে বেছে নিন। একাধিক পেশি বেছে নিতে পারেন।",
+  "Choose exercises": "ব্যায়াম বেছে নিন",
+  "Change muscles": "পেশি পরিবর্তন করুন",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "আপনার পছন্দের তালিকা ও ইতিহাস অনুযায়ী প্রাথমিক নির্বাচন। শুরু করার আগে ব্যায়াম যোগ করুন বা সরান।",
+  "Selected exercises": "নির্বাচিত ব্যায়াম",
+  "Choose at least one exercise to start.": "শুরু করতে অন্তত একটি ব্যায়াম বেছে নিন।",
+  "More exercises": "আরও ব্যায়াম",
+  "Search exercises": "ব্যায়াম খুঁজুন",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "এই পেশি ও আপনার সরঞ্জামের জন্য কোনো ব্যায়াম নেই। অন্য পেশি বেছে নিন বা সেটিংসে সরঞ্জামের প্রোফাইল পরিবর্তন করুন।",
+  "Exercise details: {0}": "ব্যায়ামের বিবরণ: {0}",
+  "Remove {0} from workout": "ওয়ার্কআউট থেকে {0} সরান",
+  "Add {0} to workout": "ওয়ার্কআউটে {0} যোগ করুন",
   'Confirm': 'নিশ্চিত করুন',
   'Cancel': 'বাতিল',
   'Press back again to exit': 'বের হতে আবার ব্যাক চাপুন',

@@ -8,6 +8,11 @@
   "orientation": "portrait",
   "background_color": "#0c0e12",
   "theme_color": "#0c0e12",
+  "shortcuts": [
+    { "name": "Workout", "url": "./#/workout" },
+    { "name": "Train by muscle", "url": "./#/train" },
+    { "name": "Check in", "url": "./#/checkin" }
+  ],
   "icons": [
     { "src": "icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }

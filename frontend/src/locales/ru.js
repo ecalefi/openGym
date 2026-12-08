@@ -1,5 +1,21 @@
 // Russian UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "Тренировка по мышцам",
+  "Review your workout": "Проверить тренировку",
+  "Choose the muscles you want to train.": "Выберите мышцы, которые хотите тренировать.",
+  "Tap the map or choose below. You can select more than one muscle.": "Нажмите на карту или выберите ниже. Можно выбрать несколько мышц.",
+  "Choose exercises": "Выбрать упражнения",
+  "Change muscles": "Изменить мышцы",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Начальная подборка по избранному и истории. Добавьте или удалите упражнения перед началом.",
+  "Selected exercises": "Выбранные упражнения",
+  "Choose at least one exercise to start.": "Выберите хотя бы одно упражнение для начала.",
+  "More exercises": "Другие упражнения",
+  "Search exercises": "Поиск упражнений",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Нет упражнений для этих мышц и вашего оборудования. Выберите другие мышцы или измените профиль оборудования в настройках.",
+  "Exercise details: {0}": "Подробности упражнения: {0}",
+  "Remove {0} from workout": "Удалить {0} из тренировки",
+  "Add {0} to workout": "Добавить {0} в тренировку",
   'Confirm': 'Подтвердить',
   'Cancel': 'Отмена',
   'Press back again to exit': 'Нажмите «Назад» ещё раз, чтобы выйти',

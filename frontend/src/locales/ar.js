@@ -1,5 +1,21 @@
 // Arabic UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "التدريب حسب العضلة",
+  "Review your workout": "مراجعة التمرين",
+  "Choose the muscles you want to train.": "اختر العضلات التي تريد تدريبها.",
+  "Tap the map or choose below. You can select more than one muscle.": "اضغط على الخريطة أو اختر أدناه. يمكنك اختيار أكثر من عضلة.",
+  "Choose exercises": "اختيار التمارين",
+  "Change muscles": "تغيير العضلات",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "اختيار أولي بناءً على المفضلة والسجل. أضف التمارين أو أزلها قبل البدء.",
+  "Selected exercises": "التمارين المختارة",
+  "Choose at least one exercise to start.": "اختر تمرينًا واحدًا على الأقل للبدء.",
+  "More exercises": "المزيد من التمارين",
+  "Search exercises": "البحث عن تمارين",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "لا توجد تمارين تناسب هذه العضلات ومعداتك. جرّب عضلات أخرى أو غيّر ملف المعدات في الإعدادات.",
+  "Exercise details: {0}": "تفاصيل التمرين: {0}",
+  "Remove {0} from workout": "إزالة {0} من التدريب",
+  "Add {0} to workout": "إضافة {0} إلى التدريب",
   'Confirm': 'تأكيد',
   'Cancel': 'إلغاء',
   'Press back again to exit': 'اضغط زر الرجوع مرة أخرى للخروج',

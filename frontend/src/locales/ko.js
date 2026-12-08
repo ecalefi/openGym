@@ -1,5 +1,21 @@
 // Korean UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "근육별 운동",
+  "Review your workout": "운동 검토",
+  "Choose the muscles you want to train.": "운동할 근육을 선택하세요.",
+  "Tap the map or choose below. You can select more than one muscle.": "신체 지도를 누르거나 아래에서 선택하세요. 여러 근육을 선택할 수 있습니다.",
+  "Choose exercises": "운동 선택",
+  "Change muscles": "근육 변경",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "즐겨찾기와 기록을 바탕으로 한 초기 선택입니다. 시작 전에 운동을 추가하거나 제거하세요.",
+  "Selected exercises": "선택한 운동",
+  "Choose at least one exercise to start.": "시작하려면 운동을 하나 이상 선택하세요.",
+  "More exercises": "더 많은 운동",
+  "Search exercises": "운동 검색",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "선택한 근육과 장비에 맞는 운동이 없습니다. 다른 근육을 선택하거나 설정에서 장비 프로필을 변경하세요.",
+  "Exercise details: {0}": "운동 상세 정보: {0}",
+  "Remove {0} from workout": "운동에서 {0} 제거",
+  "Add {0} to workout": "운동에 {0} 추가",
   'Confirm': '확인',
   'Cancel': '취소',
   'Press back again to exit': '뒤로를 한 번 더 누르면 종료됩니다',

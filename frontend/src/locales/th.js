@@ -1,5 +1,21 @@
 // Thai UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "ฝึกตามกล้ามเนื้อ",
+  "Review your workout": "ตรวจสอบการฝึก",
+  "Choose the muscles you want to train.": "เลือกกล้ามเนื้อที่ต้องการฝึก",
+  "Tap the map or choose below. You can select more than one muscle.": "แตะแผนภาพหรือเลือกด้านล่าง คุณเลือกได้หลายกล้ามเนื้อ",
+  "Choose exercises": "เลือกท่าออกกำลังกาย",
+  "Change muscles": "เปลี่ยนกล้ามเนื้อ",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "รายการเริ่มต้นจากรายการโปรดและประวัติของคุณ เพิ่มหรือลบท่าก่อนเริ่มฝึก",
+  "Selected exercises": "ท่าที่เลือก",
+  "Choose at least one exercise to start.": "เลือกอย่างน้อยหนึ่งท่าเพื่อเริ่ม",
+  "More exercises": "ท่าเพิ่มเติม",
+  "Search exercises": "ค้นหาท่าออกกำลังกาย",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "ไม่มีท่าที่ตรงกับกล้ามเนื้อและอุปกรณ์ของคุณ ลองเลือกกล้ามเนื้ออื่นหรือเปลี่ยนโปรไฟล์อุปกรณ์ในการตั้งค่า",
+  "Exercise details: {0}": "รายละเอียดท่า: {0}",
+  "Remove {0} from workout": "ลบ {0} ออกจากการฝึก",
+  "Add {0} to workout": "เพิ่ม {0} ในการฝึก",
   // --- generic ---
   'Confirm': 'ยืนยัน',
   'Cancel': 'ยกเลิก',

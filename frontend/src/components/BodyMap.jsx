@@ -27,6 +27,7 @@ function useBodyPaths() {
 }
 
 function View({ view, levels, onMuscle, selected }) {
+  const isSelected = slug => Array.isArray(selected) ? selected.includes(slug) : selected === slug
   const activate = (event, slug) => {
     if (event.key !== 'Enter' && event.key !== ' ') return
     if (event.key === ' ') event.preventDefault()
@@ -39,14 +40,14 @@ function View({ view, levels, onMuscle, selected }) {
       {MUSCLES.map(slug => (view.p[slug] || []).map((d, i) =>
         <path
           key={slug + i}
-          className={'bm-m l' + (levels[slug] || 0) + (selected === slug ? ' sel' : '')}
+          className={'bm-m l' + (levels[slug] || 0) + (isSelected(slug) ? ' sel' : '')}
           d={d}
           onClick={onMuscle ? () => onMuscle(slug) : undefined}
           onKeyDown={onMuscle ? event => activate(event, slug) : undefined}
           role={onMuscle ? 'button' : undefined}
           tabIndex={onMuscle ? 0 : undefined}
           aria-label={onMuscle ? t(MUSCLE_NAME[slug]) : undefined}
-          aria-pressed={onMuscle ? selected === slug : undefined}
+          aria-pressed={onMuscle ? isSelected(slug) : undefined}
         >
           <title>{t(MUSCLE_NAME[slug])}</title>
         </path>))}

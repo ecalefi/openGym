@@ -1,5 +1,21 @@
 // Simplified Chinese UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "按肌群训练",
+  "Review your workout": "检查训练内容",
+  "Choose the muscles you want to train.": "选择你想训练的肌肉。",
+  "Tap the map or choose below. You can select more than one muscle.": "点击身体图或在下方选择。可以选择多个肌群。",
+  "Choose exercises": "选择动作",
+  "Change muscles": "更改肌群",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "根据收藏和训练历史生成的初始选择。开始前可添加或移除动作。",
+  "Selected exercises": "已选动作",
+  "Choose at least one exercise to start.": "至少选择一个动作才能开始。",
+  "More exercises": "更多动作",
+  "Search exercises": "搜索动作",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "没有符合这些肌群和器材的动作。请尝试其他肌群，或在设置中更改器材配置。",
+  "Exercise details: {0}": "动作详情：{0}",
+  "Remove {0} from workout": "从训练中移除{0}",
+  "Add {0} to workout": "将{0}加入训练",
   'Confirm': '确认',
   'Cancel': '取消',
   'Press back again to exit': '再按一次返回退出',

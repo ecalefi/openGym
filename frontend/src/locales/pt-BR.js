@@ -4,6 +4,22 @@
 import pt from './pt.js'
 
 export const PT_BR_OVERRIDES = {
+  // Muscle-based workout builder.
+  "Train by muscle": "Treinar por músculo",
+  "Review your workout": "Revisar o treino",
+  "Choose the muscles you want to train.": "Escolha os músculos que quer treinar.",
+  "Tap the map or choose below. You can select more than one muscle.": "Toque no mapa ou escolha abaixo. Você pode selecionar vários músculos.",
+  "Choose exercises": "Escolher exercícios",
+  "Change muscles": "Alterar músculos",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Uma seleção inicial baseada nos seus favoritos e histórico. Adicione ou remova exercícios antes de começar.",
+  "Selected exercises": "Exercícios selecionados",
+  "Choose at least one exercise to start.": "Escolha pelo menos um exercício para começar.",
+  "More exercises": "Mais exercícios",
+  "Search exercises": "Buscar exercícios",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Nenhum exercício corresponde a esses músculos e equipamentos. Experimente outros músculos ou altere o perfil de equipamentos nas Configurações.",
+  "Exercise details: {0}": "Detalhes do exercício: {0}",
+  "Remove {0} from workout": "Remover {0} do treino",
+  "Add {0} to workout": "Adicionar {0} ao treino",
   '{0} set brings an {1} with it. Switch on Effort per set in Settings to see it.': '{0} série traz um {1} junto. Ative “Esforço por série” nas Configurações para ver.',
   'Add to this set': 'Adicionar a esta série',
   'Copy this exercise’s warm-up sets, and the rest and note from its Exercise settings, into the routine. A note added for today stays with this workout. Your workout history is kept.': 'Copia para a rotina as séries de aquecimento deste exercício, e o descanso e a anotação das Configurações do exercício dele. Uma anotação adicionada para hoje fica com este treino. Seu histórico de treinos é mantido.',

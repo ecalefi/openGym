@@ -3,12 +3,23 @@
 // to identical entries, or the two paths drift apart the first time a prescription rule changes.
 // Imports both history.js and progression.js (which itself imports history.js); nothing in
 // either imports this file, so there is no cycle.
-import { buildSets, applyIntensifierPlan, modeOf, barFloor } from './history.js'
+import { buildSets, applyIntensifierPlan, modeOf, barFloor, freestyleConfig, defaultConfig } from './history.js'
 import { isWarmupRow } from './workout-model.js'
 import { nextPrescription, applyPrescription, defaultIncrement, weightIncrement, plannedOf } from './progression.js'
 import { dropGrid } from './plates.js'
 import { backoffStepOf, applyBackoff } from './backoff.js'
-import { dbLoadFor, historyAs, ownedWeightsFor } from './dumbbells.js'
+import { dbLoadFor, historyAs, ownedWeightsFor, withMeaning } from './dumbbells.js'
+
+// The same defaults and last completed loads as a quick-add in a freestyle workout.
+export function buildFreestyleEntry(st, id) {
+  const cfg = freestyleConfig(st, { id, ...defaultConfig(id) })
+  const past = historyAs(st, id, dbLoadFor(st, cfg))
+  return { id, target: withMeaning(st, cfg, id), plan: null,
+    sets: applyIntensifierPlan(buildSets(past, cfg, {
+      step: modeOf(cfg) === 'reps' ? (ownedWeightsFor(st, cfg) || weightIncrement(cfg, st.unit)) : defaultIncrement(id, st.unit),
+      preferLast: true,
+    }), cfg, dropGrid(st, cfg)) }
+}
 
 /**
  * Where a planned session's reps come from (Settings → During a workout). 'plan', the default:

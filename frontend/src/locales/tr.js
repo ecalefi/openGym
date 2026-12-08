@@ -1,5 +1,21 @@
 // Turkish UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "Kasa göre antrenman",
+  "Review your workout": "Antrenmanı gözden geçir",
+  "Choose the muscles you want to train.": "Çalıştırmak istediğin kasları seç.",
+  "Tap the map or choose below. You can select more than one muscle.": "Haritaya dokun veya aşağıdan seç. Birden fazla kas seçebilirsin.",
+  "Choose exercises": "Egzersizleri seç",
+  "Change muscles": "Kasları değiştir",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Favorilerine ve geçmişine göre bir başlangıç seçimi. Başlamadan önce egzersiz ekle veya çıkar.",
+  "Selected exercises": "Seçilen egzersizler",
+  "Choose at least one exercise to start.": "Başlamak için en az bir egzersiz seç.",
+  "More exercises": "Diğer egzersizler",
+  "Search exercises": "Egzersiz ara",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Bu kaslara ve ekipmanına uygun egzersiz yok. Başka kaslar seç veya Ayarlar’dan ekipman profilini değiştir.",
+  "Exercise details: {0}": "Egzersiz ayrıntıları: {0}",
+  "Remove {0} from workout": "{0} egzersizini antrenmandan çıkar",
+  "Add {0} to workout": "{0} egzersizini antrenmana ekle",
   'Confirm': 'Onayla',
   'Cancel': 'İptal',
   'Press back again to exit': 'Çıkmak için geri tuşuna tekrar basın',

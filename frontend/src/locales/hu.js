@@ -1,5 +1,21 @@
 // Hungarian UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "Edzés izom szerint",
+  "Review your workout": "Edzés áttekintése",
+  "Choose the muscles you want to train.": "Válaszd ki az edzeni kívánt izmokat.",
+  "Tap the map or choose below. You can select more than one muscle.": "Érintsd meg a térképet vagy válassz alább. Több izmot is kiválaszthatsz.",
+  "Choose exercises": "Gyakorlatok kiválasztása",
+  "Change muscles": "Izmok módosítása",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Kezdeti válogatás a kedvenceid és előzményeid alapján. Kezdés előtt adj hozzá vagy távolíts el gyakorlatokat.",
+  "Selected exercises": "Kiválasztott gyakorlatok",
+  "Choose at least one exercise to start.": "Válassz legalább egy gyakorlatot a kezdéshez.",
+  "More exercises": "További gyakorlatok",
+  "Search exercises": "Gyakorlatok keresése",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Nincs megfelelő gyakorlat ezekhez az izmokhoz és eszközökhöz. Válassz más izmokat, vagy módosítsd az eszközprofilt a Beállításokban.",
+  "Exercise details: {0}": "Gyakorlat részletei: {0}",
+  "Remove {0} from workout": "{0} eltávolítása az edzésből",
+  "Add {0} to workout": "{0} hozzáadása az edzéshez",
   // --- generic ---
   'Confirm': 'Megerősítés',
   'Cancel': 'Mégse',

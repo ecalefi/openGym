@@ -1,5 +1,21 @@
 // Hindi UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "मांसपेशी के अनुसार प्रशिक्षण",
+  "Review your workout": "वर्कआउट की समीक्षा करें",
+  "Choose the muscles you want to train.": "वे मांसपेशियाँ चुनें जिन्हें आप प्रशिक्षित करना चाहते हैं।",
+  "Tap the map or choose below. You can select more than one muscle.": "मानचित्र पर टैप करें या नीचे चुनें। आप कई मांसपेशियाँ चुन सकते हैं।",
+  "Choose exercises": "व्यायाम चुनें",
+  "Change muscles": "मांसपेशियाँ बदलें",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "आपके पसंदीदा और इतिहास पर आधारित शुरुआती चयन। शुरू करने से पहले व्यायाम जोड़ें या हटाएँ।",
+  "Selected exercises": "चुने गए व्यायाम",
+  "Choose at least one exercise to start.": "शुरू करने के लिए कम से कम एक व्यायाम चुनें।",
+  "More exercises": "और व्यायाम",
+  "Search exercises": "व्यायाम खोजें",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "इन मांसपेशियों और आपके उपकरणों के लिए कोई व्यायाम नहीं मिला। दूसरी मांसपेशियाँ चुनें या सेटिंग्स में उपकरण प्रोफ़ाइल बदलें।",
+  "Exercise details: {0}": "व्यायाम विवरण: {0}",
+  "Remove {0} from workout": "वर्कआउट से {0} हटाएँ",
+  "Add {0} to workout": "वर्कआउट में {0} जोड़ें",
   'Confirm': 'पुष्टि करें',
   'Cancel': 'रद्द करें',
   'Press back again to exit': 'बाहर निकलने के लिए फिर से बैक दबाएँ',

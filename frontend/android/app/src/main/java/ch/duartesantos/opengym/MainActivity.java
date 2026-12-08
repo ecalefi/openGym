@@ -27,6 +27,7 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(BackupFolderPlugin.class);
         registerPlugin(SystemBarsPlugin.class);
         super.onCreate(savedInstanceState);
+        WorkoutShortcuts.publish(this);
         passSystemBarsToPage();
     }
 

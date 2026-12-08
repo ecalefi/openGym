@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="shortcut_workout">Treino</string>
+    <string name="shortcut_muscles">Treinar por músculo</string>
+    <string name="shortcut_checkin">Check-in</string>
+</resources>

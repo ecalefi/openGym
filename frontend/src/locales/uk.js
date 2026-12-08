@@ -1,5 +1,21 @@
 // Ukrainian UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "Тренування за м’язами",
+  "Review your workout": "Переглянути тренування",
+  "Choose the muscles you want to train.": "Виберіть м’язи, які хочете тренувати.",
+  "Tap the map or choose below. You can select more than one muscle.": "Торкніться карти або виберіть нижче. Можна вибрати кілька м’язів.",
+  "Choose exercises": "Вибрати вправи",
+  "Change muscles": "Змінити м’язи",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Початкова добірка за улюбленими та історією. Додайте або видаліть вправи перед початком.",
+  "Selected exercises": "Вибрані вправи",
+  "Choose at least one exercise to start.": "Виберіть хоча б одну вправу для початку.",
+  "More exercises": "Інші вправи",
+  "Search exercises": "Пошук вправ",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Немає вправ для цих м’язів і вашого обладнання. Виберіть інші м’язи або змініть профіль обладнання в налаштуваннях.",
+  "Exercise details: {0}": "Деталі вправи: {0}",
+  "Remove {0} from workout": "Видалити {0} з тренування",
+  "Add {0} to workout": "Додати {0} до тренування",
   'Confirm': 'Підтвердити',
   'Cancel': 'Скасувати',
   'Press back again to exit': 'Натисни «Назад» ще раз, щоб вийти',

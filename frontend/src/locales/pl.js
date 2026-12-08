@@ -1,5 +1,21 @@
 // Polish UI strings. Keys are the English source strings (see lib/i18n.js).
 export default {
+  // Muscle-based workout builder.
+  "Train by muscle": "Trenuj według mięśni",
+  "Review your workout": "Sprawdź trening",
+  "Choose the muscles you want to train.": "Wybierz mięśnie, które chcesz trenować.",
+  "Tap the map or choose below. You can select more than one muscle.": "Dotknij mapy lub wybierz poniżej. Możesz wybrać kilka mięśni.",
+  "Choose exercises": "Wybierz ćwiczenia",
+  "Change muscles": "Zmień mięśnie",
+  "A starting selection, based on your favourites and history. Add or remove exercises before starting.": "Wstępny wybór na podstawie ulubionych i historii. Dodaj lub usuń ćwiczenia przed rozpoczęciem.",
+  "Selected exercises": "Wybrane ćwiczenia",
+  "Choose at least one exercise to start.": "Wybierz co najmniej jedno ćwiczenie, aby rozpocząć.",
+  "More exercises": "Więcej ćwiczeń",
+  "Search exercises": "Szukaj ćwiczeń",
+  "No exercises match these muscles and your equipment. Try other muscles or change your equipment profile in Settings.": "Brak ćwiczeń dla tych mięśni i Twojego sprzętu. Wybierz inne mięśnie lub zmień profil sprzętu w Ustawieniach.",
+  "Exercise details: {0}": "Szczegóły ćwiczenia: {0}",
+  "Remove {0} from workout": "Usuń {0} z treningu",
+  "Add {0} to workout": "Dodaj {0} do treningu",
   'Confirm': 'Potwierdź',
   'Cancel': 'Anuluj',
   'Press back again to exit': 'Naciśnij wstecz ponownie, aby wyjść',

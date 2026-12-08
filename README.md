@@ -73,6 +73,12 @@ if you want to try it before installing anything.
 
 **Training**
 
+- **Train by muscle** from Home or Start workout: select several muscles on the body map,
+  review an equipment-filtered shortlist, add or remove exercises, then start a freestyle
+  session with your previous loads. Your weekly plan stays intact.
+- Android launcher shortcuts (long-press the app icon after opening it once) for workouts,
+  training by muscle and gym check-in. The installed web app also exposes these shortcuts
+  where supported. A workout in progress is resumed rather than replaced.
 - Guided sessions: today's workout starts itself, weights are pre-filled from last time, a rest
   timer runs between sets, PRs are detected as you go. On a rest day it tells you when the next
   session is.
